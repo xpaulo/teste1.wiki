@@ -1,6 +1,7 @@
 #Welcome to the teste1 wiki
 ##Here you'll can see a test page to practice
 *Here's a link: [LINK](http://www.ime.unicamp.br/~ma211/MaterialComplementar.php "LINK")
->pequeno teste para saber o que é HTML blockquote, haha.
+>Pequeno teste para saber o que é HTML blockquote, haha.
 * *Enfatizando*
-* **enfatizando mais ainda**  *Efatizando menos, agora na mesma linha*
+* **Enfatizando mais ainda**     *Efatizando menos, agora na mesma linha* olá world.
+*![Imagem legal](http://image.slidesharecdn.com/palestranied-modalidadeseeducao-150818193101-lva1-app6891/95/mouseteclado-x-toquecaneta-as-modalidades-de-interao-em-contextos-educacionais-43-638.jpg?cb=1439926489"IMAGEM").
